@@ -41,9 +41,8 @@
   "num_features": 31,
   "story": [
     "maf-normal-33.5872",
-    "maf-imbalance-6g-37.6832",
-    "maf-imbalance-15g-26.624",
-    "maf-imbalance-25g-29.0816",
+    "maf-imbalance-10g-34.4064",
+    "maf-imbalance-20g-34.6112",
     "maf-imbalance-35g-34.4064",
     "maf-horizontal-misalignment-0.5mm-31.5392",
     "maf-horizontal-misalignment-2.0mm-27.2384",
@@ -1746,8 +1745,162 @@
       ]
     },
     {
-      "id": "maf-imbalance-10g-36.864",
+      "id": "maf-imbalance-10g-34.4064",
       "file": "rec/011.bin",
+      "title": "Imbalance 10g @ 2064 rpm",
+      "label": "IMBALANCE",
+      "severity": 0.2857,
+      "size": "10g",
+      "fault": "imbalance",
+      "rot_hz": 34.406,
+      "split": "test",
+      "n": 16000,
+      "device": [
+        {
+          "c": "IMBALANCE",
+          "s": 0.256,
+          "a": 1.353,
+          "u": false,
+          "t": "WATCH",
+          "h": 74,
+          "r": 34.05,
+          "ms": 10.29
+        },
+        {
+          "c": "IMBALANCE",
+          "s": 0.2694,
+          "a": 1.347,
+          "u": false,
+          "t": "WATCH",
+          "h": 74,
+          "r": 33.64,
+          "ms": 10.37
+        },
+        {
+          "c": "IMBALANCE",
+          "s": 0.2829,
+          "a": 1.761,
+          "u": false,
+          "t": "WATCH",
+          "h": 73,
+          "r": 33.52,
+          "ms": 10.28
+        },
+        {
+          "c": "IMBALANCE",
+          "s": 0.2694,
+          "a": 1.79,
+          "u": false,
+          "t": "WATCH",
+          "h": 73,
+          "r": 33.5,
+          "ms": 10.28
+        },
+        {
+          "c": "IMBALANCE",
+          "s": 0.2829,
+          "a": 1.253,
+          "u": false,
+          "t": "WATCH",
+          "h": 72,
+          "r": 33.5,
+          "ms": 10.37
+        },
+        {
+          "c": "IMBALANCE",
+          "s": 0.2964,
+          "a": 1.353,
+          "u": false,
+          "t": "WATCH",
+          "h": 71,
+          "r": 33.49,
+          "ms": 10.27
+        },
+        {
+          "c": "IMBALANCE",
+          "s": 0.2829,
+          "a": 1.579,
+          "u": false,
+          "t": "WATCH",
+          "h": 72,
+          "r": 33.43,
+          "ms": 10.29
+        },
+        {
+          "c": "IMBALANCE",
+          "s": 0.2829,
+          "a": 1.504,
+          "u": false,
+          "t": "WATCH",
+          "h": 72,
+          "r": 33.45,
+          "ms": 10.37
+        },
+        {
+          "c": "IMBALANCE",
+          "s": 0.2964,
+          "a": 1.994,
+          "u": false,
+          "t": "WATCH",
+          "h": 71,
+          "r": 33.51,
+          "ms": 10.28
+        },
+        {
+          "c": "IMBALANCE",
+          "s": 0.2964,
+          "a": 1.552,
+          "u": false,
+          "t": "WATCH",
+          "h": 71,
+          "r": 33.42,
+          "ms": 10.28
+        },
+        {
+          "c": "IMBALANCE",
+          "s": 0.2964,
+          "a": 1.626,
+          "u": false,
+          "t": "WATCH",
+          "h": 71,
+          "r": 33.4,
+          "ms": 10.37
+        },
+        {
+          "c": "IMBALANCE",
+          "s": 0.2829,
+          "a": 1.84,
+          "u": false,
+          "t": "WATCH",
+          "h": 71,
+          "r": 33.47,
+          "ms": 10.27
+        },
+        {
+          "c": "IMBALANCE",
+          "s": 0.2964,
+          "a": 1.632,
+          "u": false,
+          "t": "WATCH",
+          "h": 71,
+          "r": 33.58,
+          "ms": 10.28
+        },
+        {
+          "c": "IMBALANCE",
+          "s": 0.2829,
+          "a": 1.584,
+          "u": false,
+          "t": "WATCH",
+          "h": 71,
+          "r": 33.64,
+          "ms": 10.37
+        }
+      ]
+    },
+    {
+      "id": "maf-imbalance-10g-36.864",
+      "file": "rec/012.bin",
       "title": "Imbalance 10g @ 2212 rpm",
       "label": "IMBALANCE",
       "severity": 0.2857,
@@ -1901,7 +2054,7 @@
     },
     {
       "id": "maf-imbalance-10g-55.9104",
-      "file": "rec/012.bin",
+      "file": "rec/013.bin",
       "title": "Imbalance 10g @ 3355 rpm",
       "label": "IMBALANCE",
       "severity": 0.2857,
@@ -2055,7 +2208,7 @@
     },
     {
       "id": "maf-imbalance-15g-13.312",
-      "file": "rec/013.bin",
+      "file": "rec/014.bin",
       "title": "Imbalance 15g @ 799 rpm",
       "label": "IMBALANCE",
       "severity": 0.4286,
@@ -2203,160 +2356,6 @@
           "t": "WARNING",
           "h": 63,
           "r": 39.06,
-          "ms": 10.37
-        }
-      ]
-    },
-    {
-      "id": "maf-imbalance-15g-26.624",
-      "file": "rec/014.bin",
-      "title": "Imbalance 15g @ 1597 rpm",
-      "label": "IMBALANCE",
-      "severity": 0.4286,
-      "size": "15g",
-      "fault": "imbalance",
-      "rot_hz": 26.624,
-      "split": "test",
-      "n": 16000,
-      "device": [
-        {
-          "c": "IMBALANCE",
-          "s": 0.4985,
-          "a": 1.562,
-          "u": false,
-          "t": "WARNING",
-          "h": 50,
-          "r": 25.98,
-          "ms": 10.28
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.5119,
-          "a": 1.702,
-          "u": false,
-          "t": "WARNING",
-          "h": 49,
-          "r": 25.99,
-          "ms": 10.39
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.485,
-          "a": 1.54,
-          "u": false,
-          "t": "WARNING",
-          "h": 50,
-          "r": 25.99,
-          "ms": 10.28
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.458,
-          "a": 1.639,
-          "u": false,
-          "t": "WARNING",
-          "h": 52,
-          "r": 25.99,
-          "ms": 10.28
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.4446,
-          "a": 1.724,
-          "u": false,
-          "t": "WARNING",
-          "h": 54,
-          "r": 26.01,
-          "ms": 10.37
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.458,
-          "a": 1.763,
-          "u": false,
-          "t": "WARNING",
-          "h": 54,
-          "r": 26.01,
-          "ms": 10.28
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.4985,
-          "a": 1.831,
-          "u": false,
-          "t": "WARNING",
-          "h": 52,
-          "r": 26.02,
-          "ms": 10.29
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.4985,
-          "a": 1.861,
-          "u": false,
-          "t": "WARNING",
-          "h": 51,
-          "r": 26.01,
-          "ms": 10.38
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.4985,
-          "a": 1.667,
-          "u": false,
-          "t": "WARNING",
-          "h": 51,
-          "r": 26.0,
-          "ms": 10.28
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.5254,
-          "a": 1.768,
-          "u": false,
-          "t": "WARNING",
-          "h": 49,
-          "r": 26.01,
-          "ms": 10.29
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.5119,
-          "a": 1.61,
-          "u": false,
-          "t": "WARNING",
-          "h": 49,
-          "r": 26.01,
-          "ms": 10.37
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.5119,
-          "a": 1.645,
-          "u": false,
-          "t": "WARNING",
-          "h": 49,
-          "r": 26.01,
-          "ms": 10.27
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.4715,
-          "a": 1.454,
-          "u": false,
-          "t": "WARNING",
-          "h": 51,
-          "r": 26.0,
-          "ms": 10.29
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.458,
-          "a": 1.647,
-          "u": false,
-          "t": "WARNING",
-          "h": 53,
-          "r": 26.0,
           "ms": 10.37
         }
       ]
@@ -3286,162 +3285,8 @@
       ]
     },
     {
-      "id": "maf-imbalance-25g-29.0816",
-      "file": "rec/021.bin",
-      "title": "Imbalance 25g @ 1745 rpm",
-      "label": "IMBALANCE",
-      "severity": 0.7143,
-      "size": "25g",
-      "fault": "imbalance",
-      "rot_hz": 29.082,
-      "split": "test",
-      "n": 16000,
-      "device": [
-        {
-          "c": "IMBALANCE",
-          "s": 0.714,
-          "a": 0.828,
-          "u": false,
-          "t": "CRITICAL",
-          "h": 29,
-          "r": 28.47,
-          "ms": 10.28
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.714,
-          "a": 0.963,
-          "u": false,
-          "t": "CRITICAL",
-          "h": 29,
-          "r": 28.46,
-          "ms": 10.37
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.714,
-          "a": 0.8,
-          "u": false,
-          "t": "CRITICAL",
-          "h": 29,
-          "r": 28.47,
-          "ms": 10.29
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.7409,
-          "a": 0.739,
-          "u": false,
-          "t": "CRITICAL",
-          "h": 27,
-          "r": 28.46,
-          "ms": 10.28
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.714,
-          "a": 0.865,
-          "u": false,
-          "t": "CRITICAL",
-          "h": 28,
-          "r": 28.47,
-          "ms": 10.4
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.714,
-          "a": 0.885,
-          "u": false,
-          "t": "CRITICAL",
-          "h": 28,
-          "r": 28.48,
-          "ms": 10.28
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.714,
-          "a": 0.783,
-          "u": false,
-          "t": "CRITICAL",
-          "h": 28,
-          "r": 28.47,
-          "ms": 10.29
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.714,
-          "a": 0.757,
-          "u": false,
-          "t": "CRITICAL",
-          "h": 29,
-          "r": 28.48,
-          "ms": 10.38
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.714,
-          "a": 0.781,
-          "u": false,
-          "t": "CRITICAL",
-          "h": 29,
-          "r": 28.47,
-          "ms": 10.27
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.714,
-          "a": 0.737,
-          "u": false,
-          "t": "CRITICAL",
-          "h": 29,
-          "r": 28.45,
-          "ms": 10.28
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.714,
-          "a": 0.852,
-          "u": false,
-          "t": "CRITICAL",
-          "h": 29,
-          "r": 28.45,
-          "ms": 10.38
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.7005,
-          "a": 0.778,
-          "u": false,
-          "t": "CRITICAL",
-          "h": 29,
-          "r": 28.45,
-          "ms": 10.28
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.7005,
-          "a": 0.637,
-          "u": false,
-          "t": "CRITICAL",
-          "h": 30,
-          "r": 28.45,
-          "ms": 10.28
-        },
-        {
-          "c": "IMBALANCE",
-          "s": 0.7275,
-          "a": 0.986,
-          "u": false,
-          "t": "CRITICAL",
-          "h": 28,
-          "r": 28.46,
-          "ms": 10.38
-        }
-      ]
-    },
-    {
       "id": "maf-imbalance-25g-37.6832",
-      "file": "rec/022.bin",
+      "file": "rec/021.bin",
       "title": "Imbalance 25g @ 2261 rpm",
       "label": "IMBALANCE",
       "severity": 0.7143,
@@ -3595,7 +3440,7 @@
     },
     {
       "id": "maf-imbalance-25g-55.296",
-      "file": "rec/023.bin",
+      "file": "rec/022.bin",
       "title": "Imbalance 25g @ 3318 rpm",
       "label": "IMBALANCE",
       "severity": 0.7143,
@@ -3749,7 +3594,7 @@
     },
     {
       "id": "maf-imbalance-30g-14.9504",
-      "file": "rec/024.bin",
+      "file": "rec/023.bin",
       "title": "Imbalance 30g @ 897 rpm",
       "label": "IMBALANCE",
       "severity": 0.8571,
@@ -3903,7 +3748,7 @@
     },
     {
       "id": "maf-imbalance-30g-38.0928",
-      "file": "rec/025.bin",
+      "file": "rec/024.bin",
       "title": "Imbalance 30g @ 2286 rpm",
       "label": "IMBALANCE",
       "severity": 0.8571,
@@ -4057,7 +3902,7 @@
     },
     {
       "id": "maf-imbalance-30g-58.368",
-      "file": "rec/026.bin",
+      "file": "rec/025.bin",
       "title": "Imbalance 30g @ 3502 rpm",
       "label": "IMBALANCE",
       "severity": 0.8571,
@@ -4211,7 +4056,7 @@
     },
     {
       "id": "maf-imbalance-35g-16.5888",
-      "file": "rec/027.bin",
+      "file": "rec/026.bin",
       "title": "Imbalance 35g @ 995 rpm",
       "label": "IMBALANCE",
       "severity": 1.0,
@@ -4365,7 +4210,7 @@
     },
     {
       "id": "maf-imbalance-35g-34.4064",
-      "file": "rec/028.bin",
+      "file": "rec/027.bin",
       "title": "Imbalance 35g @ 2064 rpm",
       "label": "IMBALANCE",
       "severity": 1.0,
@@ -4519,7 +4364,7 @@
     },
     {
       "id": "maf-imbalance-35g-37.4784",
-      "file": "rec/029.bin",
+      "file": "rec/028.bin",
       "title": "Imbalance 35g @ 2249 rpm",
       "label": "IMBALANCE",
       "severity": 1.0,
@@ -4673,7 +4518,7 @@
     },
     {
       "id": "maf-imbalance-35g-54.4768",
-      "file": "rec/030.bin",
+      "file": "rec/029.bin",
       "title": "Imbalance 35g @ 3269 rpm",
       "label": "IMBALANCE",
       "severity": 1.0,
@@ -4827,7 +4672,7 @@
     },
     {
       "id": "maf-horizontal-misalignment-0.5mm-16.384",
-      "file": "rec/031.bin",
+      "file": "rec/030.bin",
       "title": "Misalignment 0.5mm @ 983 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.25,
@@ -4981,7 +4826,7 @@
     },
     {
       "id": "maf-horizontal-misalignment-0.5mm-31.5392",
-      "file": "rec/032.bin",
+      "file": "rec/031.bin",
       "title": "Misalignment 0.5mm @ 1892 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.25,
@@ -5135,7 +4980,7 @@
     },
     {
       "id": "maf-horizontal-misalignment-0.5mm-36.6592",
-      "file": "rec/033.bin",
+      "file": "rec/032.bin",
       "title": "Misalignment 0.5mm @ 2200 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.25,
@@ -5289,7 +5134,7 @@
     },
     {
       "id": "maf-horizontal-misalignment-0.5mm-55.0912",
-      "file": "rec/034.bin",
+      "file": "rec/033.bin",
       "title": "Misalignment 0.5mm @ 3305 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.25,
@@ -5443,7 +5288,7 @@
     },
     {
       "id": "maf-vertical-misalignment-0.51mm-14.9504",
-      "file": "rec/035.bin",
+      "file": "rec/034.bin",
       "title": "Misalignment 0.51mm @ 897 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.2684,
@@ -5597,7 +5442,7 @@
     },
     {
       "id": "maf-vertical-misalignment-0.51mm-35.2256",
-      "file": "rec/036.bin",
+      "file": "rec/035.bin",
       "title": "Misalignment 0.51mm @ 2114 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.2684,
@@ -5751,7 +5596,7 @@
     },
     {
       "id": "maf-vertical-misalignment-0.51mm-56.7296",
-      "file": "rec/037.bin",
+      "file": "rec/036.bin",
       "title": "Misalignment 0.51mm @ 3404 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.2684,
@@ -5905,7 +5750,7 @@
     },
     {
       "id": "maf-vertical-misalignment-0.63mm-20.48",
-      "file": "rec/038.bin",
+      "file": "rec/037.bin",
       "title": "Misalignment 0.63mm @ 1229 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.3316,
@@ -6059,7 +5904,7 @@
     },
     {
       "id": "maf-vertical-misalignment-0.63mm-39.7312",
-      "file": "rec/039.bin",
+      "file": "rec/038.bin",
       "title": "Misalignment 0.63mm @ 2384 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.3316,
@@ -6213,7 +6058,7 @@
     },
     {
       "id": "maf-vertical-misalignment-0.63mm-45.2608",
-      "file": "rec/040.bin",
+      "file": "rec/039.bin",
       "title": "Misalignment 0.63mm @ 2716 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.3316,
@@ -6367,7 +6212,7 @@
     },
     {
       "id": "maf-horizontal-misalignment-1.0mm-14.336",
-      "file": "rec/041.bin",
+      "file": "rec/040.bin",
       "title": "Misalignment 1.0mm @ 860 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.5,
@@ -6521,7 +6366,7 @@
     },
     {
       "id": "maf-horizontal-misalignment-1.0mm-31.1296",
-      "file": "rec/042.bin",
+      "file": "rec/041.bin",
       "title": "Misalignment 1.0mm @ 1868 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.5,
@@ -6675,7 +6520,7 @@
     },
     {
       "id": "maf-horizontal-misalignment-1.0mm-56.32",
-      "file": "rec/043.bin",
+      "file": "rec/042.bin",
       "title": "Misalignment 1.0mm @ 3379 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.5,
@@ -6829,7 +6674,7 @@
     },
     {
       "id": "maf-vertical-misalignment-1.27mm-18.6368",
-      "file": "rec/044.bin",
+      "file": "rec/043.bin",
       "title": "Misalignment 1.27mm @ 1118 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.6684,
@@ -6983,7 +6828,7 @@
     },
     {
       "id": "maf-vertical-misalignment-1.27mm-28.672",
-      "file": "rec/045.bin",
+      "file": "rec/044.bin",
       "title": "Misalignment 1.27mm @ 1720 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.6684,
@@ -7137,7 +6982,7 @@
     },
     {
       "id": "maf-vertical-misalignment-1.27mm-57.344",
-      "file": "rec/046.bin",
+      "file": "rec/045.bin",
       "title": "Misalignment 1.27mm @ 3441 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.6684,
@@ -7291,7 +7136,7 @@
     },
     {
       "id": "maf-vertical-misalignment-1.40mm-14.7456",
-      "file": "rec/047.bin",
+      "file": "rec/046.bin",
       "title": "Misalignment 1.40mm @ 885 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.7368,
@@ -7445,7 +7290,7 @@
     },
     {
       "id": "maf-vertical-misalignment-1.40mm-41.7792",
-      "file": "rec/048.bin",
+      "file": "rec/047.bin",
       "title": "Misalignment 1.40mm @ 2507 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.7368,
@@ -7599,7 +7444,7 @@
     },
     {
       "id": "maf-vertical-misalignment-1.40mm-57.344",
-      "file": "rec/049.bin",
+      "file": "rec/048.bin",
       "title": "Misalignment 1.40mm @ 3441 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.7368,
@@ -7753,7 +7598,7 @@
     },
     {
       "id": "maf-horizontal-misalignment-1.5mm-13.9264",
-      "file": "rec/050.bin",
+      "file": "rec/049.bin",
       "title": "Misalignment 1.5mm @ 836 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.75,
@@ -7907,7 +7752,7 @@
     },
     {
       "id": "maf-horizontal-misalignment-1.5mm-28.2624",
-      "file": "rec/051.bin",
+      "file": "rec/050.bin",
       "title": "Misalignment 1.5mm @ 1696 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.75,
@@ -8061,7 +7906,7 @@
     },
     {
       "id": "maf-horizontal-misalignment-1.5mm-51.6096",
-      "file": "rec/052.bin",
+      "file": "rec/051.bin",
       "title": "Misalignment 1.5mm @ 3097 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.75,
@@ -8215,7 +8060,7 @@
     },
     {
       "id": "maf-vertical-misalignment-1.78mm-15.1552",
-      "file": "rec/053.bin",
+      "file": "rec/052.bin",
       "title": "Misalignment 1.78mm @ 909 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.9368,
@@ -8369,7 +8214,7 @@
     },
     {
       "id": "maf-vertical-misalignment-1.78mm-36.6592",
-      "file": "rec/054.bin",
+      "file": "rec/053.bin",
       "title": "Misalignment 1.78mm @ 2200 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.9368,
@@ -8523,7 +8368,7 @@
     },
     {
       "id": "maf-vertical-misalignment-1.78mm-55.9104",
-      "file": "rec/055.bin",
+      "file": "rec/054.bin",
       "title": "Misalignment 1.78mm @ 3355 rpm",
       "label": "MISALIGNMENT",
       "severity": 0.9368,
@@ -8677,7 +8522,7 @@
     },
     {
       "id": "maf-horizontal-misalignment-2.0mm-18.6368",
-      "file": "rec/056.bin",
+      "file": "rec/055.bin",
       "title": "Misalignment 2.0mm @ 1118 rpm",
       "label": "MISALIGNMENT",
       "severity": 1.0,
@@ -8831,7 +8676,7 @@
     },
     {
       "id": "maf-vertical-misalignment-1.90mm-20.8896",
-      "file": "rec/057.bin",
+      "file": "rec/056.bin",
       "title": "Misalignment 1.90mm @ 1253 rpm",
       "label": "MISALIGNMENT",
       "severity": 1.0,
@@ -8985,7 +8830,7 @@
     },
     {
       "id": "maf-horizontal-misalignment-2.0mm-27.2384",
-      "file": "rec/058.bin",
+      "file": "rec/057.bin",
       "title": "Misalignment 2.0mm @ 1634 rpm",
       "label": "MISALIGNMENT",
       "severity": 1.0,
@@ -9139,7 +8984,7 @@
     },
     {
       "id": "maf-vertical-misalignment-1.90mm-32.5632",
-      "file": "rec/059.bin",
+      "file": "rec/058.bin",
       "title": "Misalignment 1.90mm @ 1954 rpm",
       "label": "MISALIGNMENT",
       "severity": 1.0,
@@ -9293,7 +9138,7 @@
     },
     {
       "id": "maf-horizontal-misalignment-2.0mm-35.84",
-      "file": "rec/060.bin",
+      "file": "rec/059.bin",
       "title": "Misalignment 2.0mm @ 2150 rpm",
       "label": "MISALIGNMENT",
       "severity": 1.0,
@@ -9447,7 +9292,7 @@
     },
     {
       "id": "maf-vertical-misalignment-1.90mm-44.8512",
-      "file": "rec/061.bin",
+      "file": "rec/060.bin",
       "title": "Misalignment 1.90mm @ 2691 rpm",
       "label": "MISALIGNMENT",
       "severity": 1.0,
@@ -9601,7 +9446,7 @@
     },
     {
       "id": "maf-horizontal-misalignment-2.0mm-60.0064",
-      "file": "rec/062.bin",
+      "file": "rec/061.bin",
       "title": "Misalignment 2.0mm @ 3600 rpm",
       "label": "MISALIGNMENT",
       "severity": 1.0,
@@ -9755,7 +9600,7 @@
     },
     {
       "id": "maf-normal-19.6608",
-      "file": "rec/063.bin",
+      "file": "rec/062.bin",
       "title": "Normal @ 1180 rpm",
       "label": "NORMAL",
       "severity": 0.0,
@@ -9909,7 +9754,7 @@
     },
     {
       "id": "maf-normal-33.5872",
-      "file": "rec/064.bin",
+      "file": "rec/063.bin",
       "title": "Normal @ 2015 rpm",
       "label": "NORMAL",
       "severity": 0.0,
@@ -10063,7 +9908,7 @@
     },
     {
       "id": "maf-normal-35.4304",
-      "file": "rec/065.bin",
+      "file": "rec/064.bin",
       "title": "Normal @ 2126 rpm",
       "label": "NORMAL",
       "severity": 0.0,
@@ -10217,7 +10062,7 @@
     },
     {
       "id": "maf-normal-40.3456",
-      "file": "rec/066.bin",
+      "file": "rec/065.bin",
       "title": "Normal @ 2421 rpm",
       "label": "NORMAL",
       "severity": 0.0,
@@ -10371,7 +10216,7 @@
     },
     {
       "id": "maf-normal-51.8144",
-      "file": "rec/067.bin",
+      "file": "rec/066.bin",
       "title": "Normal @ 3109 rpm",
       "label": "NORMAL",
       "severity": 0.0,
