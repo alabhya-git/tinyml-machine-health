@@ -106,7 +106,7 @@ models/                    v2 artifacts; legacy_v1_synthetic/ = the old simulate
 firmware/                  PlatformIO project; lib/motor_dsp = portable DSP/INT8/health/self-test
 dashboard/app.py           demo console (legacy/ = v1 dashboard)
 reports/metrics/           device_eval.md (ESP32) · evaluation_report.md (offline) · figures/
-docs/                      product_spec · demo_video · serial_protocol · hardware_bringup · architecture · ...
+docs/                      product_spec · demo_live · serial_protocol · hardware_bringup · architecture · ...
 ```
 
 ## Documentation
