@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated data (reproducible: python scripts/generate_dataset.py)
+data/synthetic/sessions/
+data/synthetic/manifest.csv
+data/processed/
+data/edge_impulse/
+
+# KEEP recorded hardware data under version control or back it up separately!
+# (data/recorded/ is intentionally NOT ignored)
+
+# Firmware build output
+firmware/.pio/
+firmware/.host_build/
+firmware/.vscode/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Downloaded datasets (re-fetch with scripts/fetch_mafaulda.py, fetch_dcase_fan.py)
+data/external/

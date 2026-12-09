@@ -1,0 +1,875 @@
+{
+  "model_version": "2.0.0+machine.5ed62280",
+  "class_names": [
+    "NORMAL",
+    "IMBALANCE",
+    "MISALIGNMENT"
+  ],
+  "trained_on_sources": "mafaulda",
+  "synthetic_only": false,
+  "windows": {
+    "train": 6090,
+    "val": 2058,
+    "test": 2058,
+    "reserved": 1008
+  },
+  "sessions": {
+    "train": 435,
+    "val": 147,
+    "test": 147,
+    "reserved": 72
+  },
+  "classification": {
+    "keras_float32": {
+      "val": {
+        "n": 2058,
+        "accuracy": 0.9285714285714286,
+        "macro_f1": 0.8641067584729288,
+        "running_state_macro_f1": 0.8641067584729288,
+        "per_class": {
+          "NORMAL": {
+            "precision": 0.6778523489932886,
+            "recall": 0.7214285714285714,
+            "f1": 0.698961937716263,
+            "support": 140
+          },
+          "IMBALANCE": {
+            "precision": 0.9977037887485649,
+            "recall": 0.9264392324093816,
+            "f1": 0.960751796572692,
+            "support": 938
+          },
+          "MISALIGNMENT": {
+            "precision": 0.9065510597302505,
+            "recall": 0.960204081632653,
+            "f1": 0.9326065411298315,
+            "support": 980
+          }
+        },
+        "confusion_matrix": [
+          [
+            101,
+            1,
+            38
+          ],
+          [
+            10,
+            869,
+            59
+          ],
+          [
+            38,
+            1,
+            941
+          ]
+        ],
+        "class_names": [
+          "NORMAL",
+          "IMBALANCE",
+          "MISALIGNMENT"
+        ]
+      },
+      "test": {
+        "n": 2058,
+        "accuracy": 0.9436345966958212,
+        "macro_f1": 0.9022287136093393,
+        "running_state_macro_f1": 0.9022287136093393,
+        "per_class": {
+          "NORMAL": {
+            "precision": 0.6914893617021277,
+            "recall": 0.9285714285714286,
+            "f1": 0.7926829268292683,
+            "support": 140
+          },
+          "IMBALANCE": {
+            "precision": 0.9866962305986696,
+            "recall": 0.9488272921108742,
+            "f1": 0.967391304347826,
+            "support": 938
+          },
+          "MISALIGNMENT": {
+            "precision": 0.9524793388429752,
+            "recall": 0.9408163265306122,
+            "f1": 0.946611909650924,
+            "support": 980
+          }
+        },
+        "confusion_matrix": [
+          [
+            130,
+            0,
+            10
+          ],
+          [
+            12,
+            890,
+            36
+          ],
+          [
+            46,
+            12,
+            922
+          ]
+        ],
+        "class_names": [
+          "NORMAL",
+          "IMBALANCE",
+          "MISALIGNMENT"
+        ]
+      }
+    },
+    "tflite_float32": {
+      "val": {
+        "n": 2058,
+        "accuracy": 0.9285714285714286,
+        "macro_f1": 0.8641067584729288,
+        "running_state_macro_f1": 0.8641067584729288,
+        "per_class": {
+          "NORMAL": {
+            "precision": 0.6778523489932886,
+            "recall": 0.7214285714285714,
+            "f1": 0.698961937716263,
+            "support": 140
+          },
+          "IMBALANCE": {
+            "precision": 0.9977037887485649,
+            "recall": 0.9264392324093816,
+            "f1": 0.960751796572692,
+            "support": 938
+          },
+          "MISALIGNMENT": {
+            "precision": 0.9065510597302505,
+            "recall": 0.960204081632653,
+            "f1": 0.9326065411298315,
+            "support": 980
+          }
+        },
+        "confusion_matrix": [
+          [
+            101,
+            1,
+            38
+          ],
+          [
+            10,
+            869,
+            59
+          ],
+          [
+            38,
+            1,
+            941
+          ]
+        ],
+        "class_names": [
+          "NORMAL",
+          "IMBALANCE",
+          "MISALIGNMENT"
+        ]
+      },
+      "test": {
+        "n": 2058,
+        "accuracy": 0.9436345966958212,
+        "macro_f1": 0.9022287136093393,
+        "running_state_macro_f1": 0.9022287136093393,
+        "per_class": {
+          "NORMAL": {
+            "precision": 0.6914893617021277,
+            "recall": 0.9285714285714286,
+            "f1": 0.7926829268292683,
+            "support": 140
+          },
+          "IMBALANCE": {
+            "precision": 0.9866962305986696,
+            "recall": 0.9488272921108742,
+            "f1": 0.967391304347826,
+            "support": 938
+          },
+          "MISALIGNMENT": {
+            "precision": 0.9524793388429752,
+            "recall": 0.9408163265306122,
+            "f1": 0.946611909650924,
+            "support": 980
+          }
+        },
+        "confusion_matrix": [
+          [
+            130,
+            0,
+            10
+          ],
+          [
+            12,
+            890,
+            36
+          ],
+          [
+            46,
+            12,
+            922
+          ]
+        ],
+        "class_names": [
+          "NORMAL",
+          "IMBALANCE",
+          "MISALIGNMENT"
+        ]
+      }
+    },
+    "tflite_int8": {
+      "val": {
+        "n": 2058,
+        "accuracy": 0.9295432458697764,
+        "macro_f1": 0.8654374923823506,
+        "running_state_macro_f1": 0.8654374923823506,
+        "per_class": {
+          "NORMAL": {
+            "precision": 0.6824324324324325,
+            "recall": 0.7214285714285714,
+            "f1": 0.7013888888888888,
+            "support": 140
+          },
+          "IMBALANCE": {
+            "precision": 0.9977064220183486,
+            "recall": 0.9275053304904051,
+            "f1": 0.9613259668508287,
+            "support": 938
+          },
+          "MISALIGNMENT": {
+            "precision": 0.9075144508670521,
+            "recall": 0.9612244897959183,
+            "f1": 0.933597621407334,
+            "support": 980
+          }
+        },
+        "confusion_matrix": [
+          [
+            101,
+            1,
+            38
+          ],
+          [
+            10,
+            870,
+            58
+          ],
+          [
+            37,
+            1,
+            942
+          ]
+        ],
+        "class_names": [
+          "NORMAL",
+          "IMBALANCE",
+          "MISALIGNMENT"
+        ]
+      },
+      "test": {
+        "n": 2058,
+        "accuracy": 0.9431486880466472,
+        "macro_f1": 0.9012452462843658,
+        "running_state_macro_f1": 0.9012452462843658,
+        "per_class": {
+          "NORMAL": {
+            "precision": 0.6878306878306878,
+            "recall": 0.9285714285714286,
+            "f1": 0.790273556231003,
+            "support": 140
+          },
+          "IMBALANCE": {
+            "precision": 0.9866962305986696,
+            "recall": 0.9488272921108742,
+            "f1": 0.967391304347826,
+            "support": 938
+          },
+          "MISALIGNMENT": {
+            "precision": 0.9524301964839711,
+            "recall": 0.939795918367347,
+            "f1": 0.9460708782742681,
+            "support": 980
+          }
+        },
+        "confusion_matrix": [
+          [
+            130,
+            0,
+            10
+          ],
+          [
+            12,
+            890,
+            36
+          ],
+          [
+            47,
+            12,
+            921
+          ]
+        ],
+        "class_names": [
+          "NORMAL",
+          "IMBALANCE",
+          "MISALIGNMENT"
+        ]
+      }
+    },
+    "int8_reference_engine": {
+      "val": {
+        "n": 2058,
+        "accuracy": 0.9295432458697764,
+        "macro_f1": 0.8654374923823506,
+        "running_state_macro_f1": 0.8654374923823506,
+        "per_class": {
+          "NORMAL": {
+            "precision": 0.6824324324324325,
+            "recall": 0.7214285714285714,
+            "f1": 0.7013888888888888,
+            "support": 140
+          },
+          "IMBALANCE": {
+            "precision": 0.9977064220183486,
+            "recall": 0.9275053304904051,
+            "f1": 0.9613259668508287,
+            "support": 938
+          },
+          "MISALIGNMENT": {
+            "precision": 0.9075144508670521,
+            "recall": 0.9612244897959183,
+            "f1": 0.933597621407334,
+            "support": 980
+          }
+        },
+        "confusion_matrix": [
+          [
+            101,
+            1,
+            38
+          ],
+          [
+            10,
+            870,
+            58
+          ],
+          [
+            37,
+            1,
+            942
+          ]
+        ],
+        "class_names": [
+          "NORMAL",
+          "IMBALANCE",
+          "MISALIGNMENT"
+        ]
+      },
+      "test": {
+        "n": 2058,
+        "accuracy": 0.9431486880466472,
+        "macro_f1": 0.9012452462843658,
+        "running_state_macro_f1": 0.9012452462843658,
+        "per_class": {
+          "NORMAL": {
+            "precision": 0.6878306878306878,
+            "recall": 0.9285714285714286,
+            "f1": 0.790273556231003,
+            "support": 140
+          },
+          "IMBALANCE": {
+            "precision": 0.9866962305986696,
+            "recall": 0.9488272921108742,
+            "f1": 0.967391304347826,
+            "support": 938
+          },
+          "MISALIGNMENT": {
+            "precision": 0.9524301964839711,
+            "recall": 0.939795918367347,
+            "f1": 0.9460708782742681,
+            "support": 980
+          }
+        },
+        "confusion_matrix": [
+          [
+            130,
+            0,
+            10
+          ],
+          [
+            12,
+            890,
+            36
+          ],
+          [
+            47,
+            12,
+            921
+          ]
+        ],
+        "class_names": [
+          "NORMAL",
+          "IMBALANCE",
+          "MISALIGNMENT"
+        ]
+      }
+    },
+    "baseline_logreg_all_features": {
+      "val": {
+        "n": 2058,
+        "accuracy": 0.9086491739552964,
+        "macro_f1": 0.7910095817253233,
+        "running_state_macro_f1": 0.7910095817253233,
+        "per_class": {
+          "NORMAL": {
+            "precision": 0.6705882352941176,
+            "recall": 0.40714285714285714,
+            "f1": 0.5066666666666667,
+            "support": 140
+          },
+          "IMBALANCE": {
+            "precision": 0.9787472035794184,
+            "recall": 0.9328358208955224,
+            "f1": 0.9552401746724891,
+            "support": 938
+          },
+          "MISALIGNMENT": {
+            "precision": 0.8693234476367007,
+            "recall": 0.9571428571428572,
+            "f1": 0.911121903836814,
+            "support": 980
+          }
+        },
+        "confusion_matrix": [
+          [
+            57,
+            4,
+            79
+          ],
+          [
+            1,
+            875,
+            62
+          ],
+          [
+            27,
+            15,
+            938
+          ]
+        ],
+        "class_names": [
+          "NORMAL",
+          "IMBALANCE",
+          "MISALIGNMENT"
+        ]
+      },
+      "test": {
+        "n": 2058,
+        "accuracy": 0.9300291545189504,
+        "macro_f1": 0.8724412680051777,
+        "running_state_macro_f1": 0.8724412680051777,
+        "per_class": {
+          "NORMAL": {
+            "precision": 0.6707317073170732,
+            "recall": 0.7857142857142857,
+            "f1": 0.7236842105263158,
+            "support": 140
+          },
+          "IMBALANCE": {
+            "precision": 0.9686147186147186,
+            "recall": 0.9541577825159915,
+            "f1": 0.9613319011815252,
+            "support": 938
+          },
+          "MISALIGNMENT": {
+            "precision": 0.9371134020618557,
+            "recall": 0.9275510204081633,
+            "f1": 0.9323076923076923,
+            "support": 980
+          }
+        },
+        "confusion_matrix": [
+          [
+            110,
+            0,
+            30
+          ],
+          [
+            12,
+            895,
+            31
+          ],
+          [
+            42,
+            29,
+            909
+          ]
+        ],
+        "class_names": [
+          "NORMAL",
+          "IMBALANCE",
+          "MISALIGNMENT"
+        ]
+      }
+    },
+    "baseline_rms_threshold": {
+      "val": {
+        "n": 2058,
+        "accuracy": 0.6948493683187561,
+        "macro_f1": 0.47887778014425936,
+        "running_state_macro_f1": 0.47887778014425936,
+        "per_class": {
+          "NORMAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 140
+          },
+          "IMBALANCE": {
+            "precision": 0.7738693467336684,
+            "recall": 0.6567164179104478,
+            "f1": 0.7104959630911188,
+            "support": 938
+          },
+          "MISALIGNMENT": {
+            "precision": 0.6450079239302694,
+            "recall": 0.8306122448979592,
+            "f1": 0.7261373773416593,
+            "support": 980
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            14,
+            126
+          ],
+          [
+            0,
+            616,
+            322
+          ],
+          [
+            0,
+            166,
+            814
+          ]
+        ],
+        "class_names": [
+          "NORMAL",
+          "IMBALANCE",
+          "MISALIGNMENT"
+        ]
+      },
+      "test": {
+        "n": 2058,
+        "accuracy": 0.7133138969873664,
+        "macro_f1": 0.49169527404702734,
+        "running_state_macro_f1": 0.49169527404702734,
+        "per_class": {
+          "NORMAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 140
+          },
+          "IMBALANCE": {
+            "precision": 0.8015267175572519,
+            "recall": 0.6716417910447762,
+            "f1": 0.7308584686774942,
+            "support": 938
+          },
+          "MISALIGNMENT": {
+            "precision": 0.6588050314465409,
+            "recall": 0.8551020408163266,
+            "f1": 0.7442273534635879,
+            "support": 980
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            14,
+            126
+          ],
+          [
+            0,
+            630,
+            308
+          ],
+          [
+            0,
+            142,
+            838
+          ]
+        ],
+        "class_names": [
+          "NORMAL",
+          "IMBALANCE",
+          "MISALIGNMENT"
+        ]
+      }
+    }
+  },
+  "notes": [
+    "Data: MaFaulDa (SMT/UFRJ) real machinery-fault-simulator recordings, underhang triaxial accelerometer resampled 50 kHz -> 3200 Hz (anti-aliased) and quantised like the ADXL345. Results are for that rig; a different machine needs its own data (or the on-device LEARN baseline).",
+    "Splits are by whole recording session; no window of a test session was seen in training.",
+    "Reserved anomaly types were never used for training, scaling, clustering or threshold selection."
+  ],
+  "session_level_int8_test": {
+    "n": 147,
+    "accuracy": 0.9591836734693877,
+    "macro_f1": 0.9453102453102454,
+    "running_state_macro_f1": 0.9453102453102454,
+    "per_class": {
+      "NORMAL": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "support": 10
+      },
+      "IMBALANCE": {
+        "precision": 0.9846153846153847,
+        "recall": 0.9552238805970149,
+        "f1": 0.9696969696969697,
+        "support": 67
+      },
+      "MISALIGNMENT": {
+        "precision": 0.9571428571428572,
+        "recall": 0.9571428571428572,
+        "f1": 0.9571428571428572,
+        "support": 70
+      }
+    },
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        64,
+        3
+      ],
+      [
+        2,
+        1,
+        67
+      ]
+    ],
+    "class_names": [
+      "NORMAL",
+      "IMBALANCE",
+      "MISALIGNMENT"
+    ]
+  },
+  "streaming_int8_test": {
+    "raw_state_accuracy": 0.9300291545189504,
+    "smoothed_final_state_accuracy": 0.9368318756073858,
+    "smoothed_unknown_rate_on_known": 0.010689990281827016,
+    "smoothing": {
+      "smoothing_window": 3,
+      "min_votes": 2
+    }
+  },
+  "quantization": {
+    "float32_size_bytes": 13184,
+    "int8_size_bytes": 5248,
+    "int8_vs_float32_argmax_agreement_test": 0.999514091350826,
+    "max_abs_probability_diff_test": 0.0935399053216541,
+    "mean_abs_probability_diff_test": 0.0021674306259948585,
+    "accuracy_delta_int8_minus_float32": -0.0004859086491739717
+  },
+  "severity": {
+    "definition": "fraction of the largest fault size in the training data (imbalance 35 g, horizontal misalignment 2.0 mm, vertical 1.90 mm)",
+    "mae_int8_fault_windows": 0.12137617802912846,
+    "mae_float32_fault_windows": 0.12097089023919806,
+    "by_size": {
+      "IMBALANCE 10g": {
+        "true": 0.2857142857142857,
+        "pred_mean": 0.33529728253682467,
+        "pred_std": 0.06963458282201758,
+        "mae": 0.06457871777467988
+      },
+      "IMBALANCE 15g": {
+        "true": 0.42857142857142855,
+        "pred_mean": 0.44200222130332667,
+        "pred_std": 0.056794706502426844,
+        "mae": 0.05078608406847027
+      },
+      "IMBALANCE 20g": {
+        "true": 0.5714285714285714,
+        "pred_mean": 0.5683160636467594,
+        "pred_std": 0.07585976014585219,
+        "mae": 0.06437569481681804
+      },
+      "IMBALANCE 25g": {
+        "true": 0.7142857142857143,
+        "pred_mean": 0.7287263037583658,
+        "pred_std": 0.0400899091307284,
+        "mae": 0.02841514771538121
+      },
+      "IMBALANCE 30g": {
+        "true": 0.8571428571428571,
+        "pred_mean": 0.8107116214398827,
+        "pred_std": 0.09588734033241102,
+        "mae": 0.06971714113591883
+      },
+      "IMBALANCE 35g": {
+        "true": 1.0,
+        "pred_mean": 0.895872426778078,
+        "pred_std": 0.053612383836508244,
+        "mae": 0.10412757322192191
+      },
+      "IMBALANCE 6g": {
+        "true": 0.17142857142857143,
+        "pred_mean": 0.27790328340870996,
+        "pred_std": 0.14253851151303462,
+        "mae": 0.13250433908737436
+      },
+      "MISALIGNMENT 0.51mm": {
+        "true": 0.26842105263157895,
+        "pred_mean": 0.5084629326633044,
+        "pred_std": 0.1636803423917697,
+        "mae": 0.25138625513566165
+      },
+      "MISALIGNMENT 0.5mm": {
+        "true": 0.25,
+        "pred_mean": 0.3921246121504477,
+        "pred_std": 0.11386513104753568,
+        "mae": 0.15453299472374574
+      },
+      "MISALIGNMENT 0.63mm": {
+        "true": 0.3315789473684211,
+        "pred_mean": 0.5513801294778075,
+        "pred_std": 0.0967537421239184,
+        "mae": 0.22196162201968345
+      },
+      "MISALIGNMENT 1.0mm": {
+        "true": 0.5,
+        "pred_mean": 0.3794226615237338,
+        "pred_std": 0.14575154528857923,
+        "mae": 0.14848062188497613
+      },
+      "MISALIGNMENT 1.27mm": {
+        "true": 0.668421052631579,
+        "pred_mean": 0.7347885983756611,
+        "pred_std": 0.06864317338220396,
+        "mae": 0.07673369057420494
+      },
+      "MISALIGNMENT 1.40mm": {
+        "true": 0.7368421052631579,
+        "pred_mean": 0.8024563604167528,
+        "pred_std": 0.12993812552817,
+        "mae": 0.11708949737754981
+      },
+      "MISALIGNMENT 1.5mm": {
+        "true": 0.75,
+        "pred_mean": 0.5340592877141067,
+        "pred_std": 0.15879770885349104,
+        "mae": 0.23068116283842496
+      },
+      "MISALIGNMENT 1.78mm": {
+        "true": 0.9368421052631579,
+        "pred_mean": 0.7598517253143448,
+        "pred_std": 0.13229916696712843,
+        "mae": 0.17974132075569685
+      },
+      "MISALIGNMENT 1.90mm": {
+        "true": 1.0,
+        "pred_mean": 0.8697992688204561,
+        "pred_std": 0.11026779231515077,
+        "mae": 0.1302007311795439
+      },
+      "MISALIGNMENT 2.0mm": {
+        "true": 1.0,
+        "pred_mean": 0.8519531592833145,
+        "pred_std": 0.1038468474640971,
+        "mae": 0.14804684071668558
+      }
+    },
+    "tier_accuracy_window": 0.6661807580174927,
+    "tier_within_one_window": 0.9645286686103013,
+    "tier_confusion": {
+      "labels": [
+        "HEALTHY",
+        "WATCH",
+        "WARNING",
+        "CRITICAL"
+      ],
+      "matrix": [
+        [
+          130,
+          6,
+          4,
+          0
+        ],
+        [
+          71,
+          230,
+          233,
+          12
+        ],
+        [
+          27,
+          81,
+          312,
+          56
+        ],
+        [
+          4,
+          26,
+          167,
+          699
+        ]
+      ]
+    }
+  },
+  "anomaly": {
+    "threshold": 4.100350856781006,
+    "known_windows": 2058,
+    "anomaly_windows": 1008,
+    "false_positive_rate_known": 0.013605442176870748,
+    "detection_rate_reserved": 0.43353174603174605,
+    "known_score_p50": 1.852042973271689,
+    "known_score_p99": 4.3344466633526215,
+    "anomaly_score_p50": 3.7635617530624828,
+    "roc_auc": 0.9235657982013666,
+    "false_positive_rate_val_known": 0.01020408163265306,
+    "per_reserved_type": {
+      "ANOMALY_BEARING": {
+        "windows": 1008,
+        "sessions": 72,
+        "detection_rate": 0.43353174603174605,
+        "median_score": 3.7635617530624828,
+        "classifier_labels_assigned": {
+          "NORMAL": 226,
+          "IMBALANCE": 90,
+          "MISALIGNMENT": 692
+        }
+      }
+    },
+    "false_positive_rate_test_known_per_class": {
+      "NORMAL": 0.0,
+      "IMBALANCE": 0.006396588486140725,
+      "MISALIGNMENT": 0.022448979591836733
+    }
+  },
+  "cross_validation": {
+    "folds": 5,
+    "model": "float32 Keras multi-task (same architecture/hyper-parameters)",
+    "severity_mae_mean": 0.09505858605684127,
+    "severity_mae_std": 0.009426222860571914,
+    "accuracy_mean": 0.965042175585397,
+    "accuracy_std": 0.011773905778086628,
+    "macro_f1_mean": 0.9363114743548341,
+    "macro_f1_std": 0.020648495387339174,
+    "running_state_macro_f1_mean": 0.9363114743548341,
+    "per_fold_accuracy": [
+      0.9647749510763209,
+      0.9471624266144814,
+      0.9584148727984344,
+      0.9740704500978473,
+      0.9807881773399014
+    ]
+  }
+}

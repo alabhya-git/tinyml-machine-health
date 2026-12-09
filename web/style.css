@@ -1,0 +1,57 @@
+:root {
+  --bg: #141414; --surface: #1b1b1b; --surface2: #232323; --border: #2e2e2e;
+  --text: #efefef; --text2: #9c9c9c; --grid: #2a2a2a; --blue: #338ced;
+  --good: #0aac23; --watch: #fbb315; --warning: #f18a59; --critical: #dc3c3d;
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 14px 22px; background: var(--bg); color: var(--text);
+       font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+         border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+h1 { font-size: 1.45rem; margin: 0; font-weight: 650; }
+.sub, .note { color: var(--text2); font-size: 0.8rem; }
+.badges { display: flex; gap: 6px; flex-wrap: wrap; }
+.badge { font-size: 0.72rem; font-weight: 600; padding: 4px 9px; border-radius: 6px; border: 1px solid var(--border);
+         background: var(--surface2); white-space: nowrap; }
+.badge.ok { border-color: var(--good); color: var(--good); }
+.badge.warn { border-color: var(--warning); color: var(--warning); }
+.badge.rec { border-color: var(--watch); color: var(--watch); }
+nav { display: flex; gap: 6px; margin: 12px 0 8px; flex-wrap: wrap; }
+nav button { background: var(--surface); }
+nav button.active { background: var(--blue); border-color: var(--blue); color: #fff; }
+button, select { background: var(--surface2); color: var(--text); border: 1px solid var(--border); border-radius: 7px;
+                 padding: 7px 12px; font-size: 0.85rem; cursor: pointer; }
+button.primary { background: #1f5fa8; border-color: #2c74c7; }
+button:disabled { opacity: 0.45; cursor: default; }
+select { max-width: 330px; }
+.panel { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 3px 0; }
+.tog { color: var(--text2); font-size: 0.85rem; }
+.warn-txt { color: var(--watch); font-size: 0.82rem; max-width: 520px; }
+.grid3 { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 10px; margin-bottom: 10px; }
+.grid2 { display: grid; grid-template-columns: 1.1fr 1fr; gap: 10px; margin-bottom: 10px; }
+@media (max-width: 1000px) { .grid3, .grid2 { grid-template-columns: 1fr; } }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 15px; min-height: 120px; }
+.card canvas { width: 100%; display: block; margin-top: 4px; }
+.tier { border-left: 7px solid var(--tc, #555); }
+.lbl { font-size: 0.72rem; color: var(--text2); text-transform: uppercase; letter-spacing: 0.08em; }
+.tier-name { font-size: 2.6rem; font-weight: 800; color: var(--tc); line-height: 1.05; margin-top: 4px; }
+.health { font-size: 1.05rem; margin: 2px 0 6px; } .health b { font-size: 1.6rem; color: var(--tc); }
+.bar { height: 10px; background: var(--surface2); border-radius: 5px; margin: 4px 0 10px; }
+.bar > div { height: 10px; border-radius: 5px; background: var(--tc); transition: width 0.25s; }
+.cond { font-size: 1.25rem; font-weight: 700; }
+.big { font-size: 1.7rem; font-weight: 750; }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 3px 12px; font-size: 0.84rem; margin-top: 6px; }
+.kv .k { color: var(--text2); } .kv .v { font-variant-numeric: tabular-nums; }
+.ok { color: var(--good); font-weight: 700; } .bad { color: var(--critical); font-weight: 700; }
+.pb { display: grid; grid-template-columns: 120px 1fr 48px; gap: 8px; align-items: center; margin: 8px 0; font-size: 0.85rem; }
+.pb .t { height: 14px; background: var(--surface2); border-radius: 4px; } .pb .t div { height: 14px; background: var(--blue); border-radius: 4px; }
+#events { font-size: 0.78rem; max-height: 165px; overflow: auto; }
+#events div { padding: 2px 0; border-bottom: 1px solid var(--grid); } #events span { color: var(--text2); margin-right: 6px; }
+#results { max-width: 1100px; }
+#results table { border-collapse: collapse; margin: 6px 0 16px; font-size: 0.86rem; }
+#results td, #results th { border: 1px solid var(--border); padding: 4px 10px; text-align: left; }
+#results th { background: var(--surface2); }
+#results h2 { font-size: 1.1rem; margin-top: 18px; }
+#results pre { background: var(--surface); border: 1px solid var(--border); padding: 10px; border-radius: 8px; font-size: 0.78rem; overflow: auto; }
+footer { margin-top: 14px; }

@@ -1,0 +1,22 @@
+# Python 3.11 - 3.13 (tested on Windows 11, Python 3.13.3)
+# Core numerics / data
+numpy>=1.26,<2.2
+pandas>=2.2,<3
+pyyaml>=6.0,<7
+scikit-learn>=1.5,<1.8
+matplotlib>=3.8,<4
+scipy>=1.13,<2          # anti-aliased resampling of MaFaulDa (fetch_mafaulda.py)
+requests>=2.31,<3       # HTTP range requests for dataset fetching
+
+# Model training + TFLite conversion / host INT8 inference
+tensorflow==2.20.0
+
+# Dashboard
+streamlit>=1.40,<2
+plotly>=5.24,<7
+
+# Serial (ESP32 hardware mode + data collection)
+pyserial>=3.5,<4
+
+# Tests
+pytest>=8,<9

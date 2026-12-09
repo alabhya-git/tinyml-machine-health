@@ -1,0 +1,19 @@
+{
+  "model_version": "2.0.0+machine.5ed62280",
+  "sizes_bytes": {
+    "float32": 13184,
+    "int8": 5248
+  },
+  "test_accuracy": {
+    "keras_float": 0.9436345966958212,
+    "tflite_float32": 0.9436345966958212,
+    "tflite_int8": 0.9431486880466472
+  },
+  "test_severity_mae": {
+    "keras_float": 0.12097089048470208,
+    "tflite_float32": 0.12097089023919806,
+    "tflite_int8": 0.12137617802912846
+  },
+  "reference_engine_agreement": 1.0,
+  "reference_engine_max_severity_diff": 0.01347176581621179
+}

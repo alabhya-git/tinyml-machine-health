@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TinyML Machine Health Monitor · demo console</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>TinyML Machine Health Monitor</h1>
+    <div class="sub">ESP32-S3 · ADXL345 at 3200 Hz · 31 FFT features → INT8 multi-task network (fault type + severity) + K-means unknown-fault detector → health tier</div>
+  </div>
+  <div class="badges" id="badges"></div>
+</header>
+
+<nav id="tabs">
+  <button data-tab="demo" class="active">▶ Demo with the ESP32</button>
+  <button data-tab="live">Live sensor + LEARN</button>
+  <button data-tab="offline">No board: recorded ESP32 results</button>
+  <button data-tab="results">Results &amp; how it works</button>
+</nav>
+
+<section id="controls" class="panel">
+  <div class="row" id="ctl-connect">
+    <button id="btn-connect" class="primary">Connect ESP32 (USB)</button>
+    <button id="btn-disconnect" disabled>Disconnect</button>
+    <span id="conn-info" class="note"></span>
+  </div>
+  <div class="row" id="ctl-demo">
+    <button id="btn-story" class="primary">▶ Play the demo story</button>
+    <label class="tog"><input type="checkbox" id="chk-realtime" checked> real-time pace</label>
+    <select id="sel-group"></select>
+    <select id="sel-rec"></select>
+    <button id="btn-play">▶ Play</button>
+    <button id="btn-stop">■ Stop</button>
+    <button id="btn-all">Play all exported (scoreboard)</button>
+    <button id="btn-reset">Reset scoreboard</button>
+  </div>
+  <div class="row" id="ctl-live">
+    <button id="btn-infer" class="primary">Live inference</button>
+    <button id="btn-learn">🧠 LEARN normal</button>
+    <button id="btn-forget">Forget baseline</button>
+    <button id="btn-selftest">Self-test</button>
+    <button id="btn-devdemo">Board's built-in demo</button>
+    <button id="btn-info">Device info</button>
+  </div>
+  <div class="row" id="ctl-offline">
+    <span class="warn-txt">No board needed: these are the ESP32's <b>recorded</b> outputs from the hardware-in-the-loop evaluation (2026-12-09), replayed at the device's pace. Not live.</span>
+    <button id="btn-off-story" class="primary">▶ Replay demo story</button>
+    <select id="sel-group-off"></select>
+    <select id="sel-rec-off"></select>
+    <button id="btn-off-play">▶ Replay</button>
+    <button id="btn-off-stop">■ Stop</button>
+  </div>
+</section>
+
+<main id="dash">
+  <div class="grid3">
+    <div class="card tier" id="card-health"></div>
+    <div class="card" id="card-truth"></div>
+    <div class="card" id="card-score"></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><div class="lbl">Health over time · one point per 0.32 s window · dashed = ground truth</div><canvas id="cv-health" height="230"></canvas></div>
+    <div class="card"><div class="lbl" id="spec-title">Spectrum of the current signal · dotted = 1× / 2× / 3× shaft speed from the device</div><canvas id="cv-spec" height="230"></canvas></div>
+  </div>
+  <div class="grid3">
+    <div class="card"><div class="lbl">Fault-type probabilities (INT8 network)</div><div id="probs"></div></div>
+    <div class="card"><div class="lbl">Unknown-fault score (K-means distance) · dashed = threshold</div><canvas id="cv-anom" height="150"></canvas></div>
+    <div class="card"><div class="lbl">Events</div><div id="events"></div></div>
+  </div>
+  <div class="note" id="foot"></div>
+</main>
+
+<main id="results" hidden></main>
+
+<footer class="note">Data: MaFaulDa machinery-fault database (SMT/COPPE/UFRJ), held-out recordings only, credited for academic use. Web Serial needs Chrome or Edge on a laptop/desktop.</footer>
+<script src="app.js"></script>
+</body>
+</html>

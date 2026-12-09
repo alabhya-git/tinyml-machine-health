@@ -1,0 +1,8 @@
+{
+  "name": "motor_dsp",
+  "version": "1.0.0",
+  "description": "Portable (no Arduino dependency) feature extraction, scaler, K-means anomaly score, INT8 MLP engine and decision smoothing. Mirrors src/dsp/features.py exactly; compiled natively by tests/test_firmware_parity.py.",
+  "frameworks": "*",
+  "platforms": "*",
+  "build": { "flags": ["-O2"] }
+}

@@ -1,0 +1,112 @@
+{
+  "model_version": "2.0.0+machine.5ed62280",
+  "tflite_sha256": "218995c5e2bbd0713351a6bb6d4e1ee3dcd4ef0cbb33c93844e06a040f020038",
+  "headers": {
+    "model_params.h": "2c3314e63c46eb021e7664598e6e2fb5ce5f2ac78088025f434262e52f77f253",
+    "model_data.h": "40213b8e175931289ab8f1d35ddf36bab293d5fdc2c0828c44403a2c0f63c987",
+    "int8_mlp_params.h": "00fef0d4e46be69659f3a86940d415cd47376d7a313e2544c186d8cab7aa5ef4",
+    "golden_vectors.h": "50b98231574019bdbae14442f6c58e76816683b4ef53b7eff5d96c530e71ec3d",
+    "demo_story.h": "f3da9f7b6a0dc17b452bbb09f8849b5b3bb0d2c2f2fbf4c24074501f8b815534"
+  },
+  "golden_vectors": [
+    {
+      "label": "NORMAL",
+      "session_id": "maf-normal-46.2848",
+      "window_index": 6,
+      "expected_class": "NORMAL",
+      "anomaly_score": 2.514673865688111,
+      "severity": 0.0134717658162117,
+      "is_anomaly": false
+    },
+    {
+      "label": "IMBALANCE",
+      "session_id": "maf-imbalance-35g-38.5024",
+      "window_index": 3,
+      "expected_class": "IMBALANCE",
+      "anomaly_score": 1.4439452125073948,
+      "severity": 0.9699671387672424,
+      "is_anomaly": false
+    },
+    {
+      "label": "MISALIGNMENT",
+      "session_id": "maf-vertical-misalignment-1.90mm-32.5632",
+      "window_index": 9,
+      "expected_class": "MISALIGNMENT",
+      "anomaly_score": 2.079077601800106,
+      "severity": 0.9834389045834542,
+      "is_anomaly": false
+    },
+    {
+      "label": "ANOMALY_BEARING",
+      "session_id": "maf-overhang-outer_race-0g-44.2368",
+      "window_index": 6,
+      "expected_class": "MISALIGNMENT",
+      "anomaly_score": 4.9469913608672,
+      "severity": 0.673588290810585,
+      "is_anomaly": true
+    }
+  ],
+  "demo_story": [
+    {
+      "session_id": "maf-normal-33.5872",
+      "title": "NORMAL",
+      "label": "NORMAL",
+      "severity": 0.0
+    },
+    {
+      "session_id": "maf-imbalance-6g-37.6832",
+      "title": "IMB 6g",
+      "label": "IMBALANCE",
+      "severity": 0.17142857142857143
+    },
+    {
+      "session_id": "maf-imbalance-15g-26.624",
+      "title": "IMB 15g",
+      "label": "IMBALANCE",
+      "severity": 0.42857142857142855
+    },
+    {
+      "session_id": "maf-imbalance-25g-29.0816",
+      "title": "IMB 25g",
+      "label": "IMBALANCE",
+      "severity": 0.7142857142857143
+    },
+    {
+      "session_id": "maf-imbalance-35g-34.4064",
+      "title": "IMB 35g",
+      "label": "IMBALANCE",
+      "severity": 1.0
+    },
+    {
+      "session_id": "maf-horizontal-misalignment-0.5mm-31.5392",
+      "title": "MIS 0.5mm",
+      "label": "MISALIGNMENT",
+      "severity": 0.25
+    },
+    {
+      "session_id": "maf-horizontal-misalignment-2.0mm-27.2384",
+      "title": "MIS 2.0mm",
+      "label": "MISALIGNMENT",
+      "severity": 1.0
+    },
+    {
+      "session_id": "maf-underhang-ball_fault-0g-29.9008",
+      "title": "UNSEEN BRG",
+      "label": "ANOMALY_BEARING",
+      "severity": 0.0
+    },
+    {
+      "session_id": "maf-normal-35.4304",
+      "title": "NORMAL",
+      "label": "NORMAL",
+      "severity": 0.0
+    }
+  ],
+  "tolerances": {
+    "feature_abs": 0.002,
+    "feature_rel": 0.001,
+    "probability": 0.04,
+    "anomaly_abs": 0.02,
+    "severity": 0.03
+  }
+}

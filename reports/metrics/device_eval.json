@@ -1,0 +1,212 @@
+{
+  "model_version": "2.0.0+machine.5ed62280",
+  "device": {
+    "type": "info",
+    "device": "esp32s3-motor-monitor",
+    "firmware_version": "2.0.0",
+    "chip": "ESP32-S3",
+    "chip_revision": 0,
+    "cores": 2,
+    "cpu_mhz": 240,
+    "flash_bytes": 8388608,
+    "psram_found": false,
+    "psram_bytes": 0,
+    "free_heap": 113336,
+    "min_free_heap": 113180,
+    "sketch_bytes": 470816,
+    "free_sketch_bytes": 1310720,
+    "sdk": "v4.4.7-dirty",
+    "model_version": "2.0.0+machine.5ed62280",
+    "trained_on": "mafaulda",
+    "synthetic_only_model": false,
+    "backend": "tflm-int8",
+    "backend_ok": true,
+    "backend_error": "",
+    "tensor_arena_bytes": 16384,
+    "tensor_arena_used": 884,
+    "sample_rate_hz": 3200.0,
+    "window_length": 2048,
+    "hop_length": 1024,
+    "num_features": 31,
+    "class_names": [
+      "NORMAL",
+      "IMBALANCE",
+      "MISALIGNMENT"
+    ],
+    "unknown_state": "UNKNOWN_ANOMALY",
+    "anomaly_threshold": 4.1004,
+    "sensor_status": "OK",
+    "sensor_device_id": "0xE5",
+    "sensor_range_g": 16,
+    "sensor_odr_hz": 3200,
+    "spi_hz": 5000000,
+    "oled": true,
+    "oled_address": "0x3C",
+    "pins": {
+      "adxl_sck": 12,
+      "adxl_mosi_sda": 11,
+      "adxl_miso_sdo": 13,
+      "adxl_cs": 10,
+      "oled_sda": 8,
+      "oled_scl": 9,
+      "led_green": 4,
+      "led_red": 5
+    },
+    "mode": "INFER"
+  },
+  "recordings": 219,
+  "windows": 3066,
+  "where": "all predictions computed ON THE ESP32 (STREAM mode); labels from the dataset",
+  "class_accuracy": 0.9431486880466472,
+  "per_class_recall": {
+    "NORMAL": 0.9285714285714286,
+    "IMBALANCE": 0.9488272921108742,
+    "MISALIGNMENT": 0.939795918367347
+  },
+  "confusion_matrix": {
+    "labels": [
+      "NORMAL",
+      "IMBALANCE",
+      "MISALIGNMENT"
+    ],
+    "matrix": [
+      [
+        130,
+        0,
+        10
+      ],
+      [
+        12,
+        890,
+        36
+      ],
+      [
+        47,
+        12,
+        921
+      ]
+    ]
+  },
+  "severity_mae_fault_windows": 0.12132675288325089,
+  "severity_mae_by_size": {
+    "IMBALANCE 10g": {
+      "mae": 0.06437312925170069,
+      "mean_pred": 0.3350912698412699,
+      "true": 0.2857142857142857
+    },
+    "IMBALANCE 15g": {
+      "mae": 0.05078707482993197,
+      "mean_pred": 0.4420015873015873,
+      "true": 0.42857142857142855
+    },
+    "IMBALANCE 20g": {
+      "mae": 0.06447255102040818,
+      "mean_pred": 0.5680335714285714,
+      "true": 0.5714285714285714
+    },
+    "IMBALANCE 25g": {
+      "mae": 0.028417142857142863,
+      "mean_pred": 0.7289100000000001,
+      "true": 0.7142857142857143
+    },
+    "IMBALANCE 30g": {
+      "mae": 0.06941061224489793,
+      "mean_pred": 0.8109028571428571,
+      "true": 0.8571428571428571
+    },
+    "IMBALANCE 35g": {
+      "mae": 0.10413015873015871,
+      "mean_pred": 0.8958698412698414,
+      "true": 1.0
+    },
+    "IMBALANCE 6g": {
+      "mae": 0.1325039795918367,
+      "mean_pred": 0.27828642857142855,
+      "true": 0.17142857142857143
+    },
+    "MISALIGNMENT 0.51mm": {
+      "mae": 0.25138315789473686,
+      "mean_pred": 0.5084628571428573,
+      "true": 0.26842105263157895
+    },
+    "MISALIGNMENT 0.5mm": {
+      "mae": 0.15463357142857145,
+      "mean_pred": 0.39222642857142853,
+      "true": 0.25
+    },
+    "MISALIGNMENT 0.63mm": {
+      "mae": 0.22176902255639094,
+      "mean_pred": 0.5511885714285714,
+      "true": 0.3315789473684211
+    },
+    "MISALIGNMENT 1.0mm": {
+      "mae": 0.14876714285714285,
+      "mean_pred": 0.37932714285714286,
+      "true": 0.5
+    },
+    "MISALIGNMENT 1.27mm": {
+      "mae": 0.07673518796992478,
+      "mean_pred": 0.7347914285714284,
+      "true": 0.668421052631579
+    },
+    "MISALIGNMENT 1.40mm": {
+      "mae": 0.11688759398496243,
+      "mean_pred": 0.8022614285714287,
+      "true": 0.7368421052631579
+    },
+    "MISALIGNMENT 1.5mm": {
+      "mae": 0.23068071428571432,
+      "mean_pred": 0.5340592857142857,
+      "true": 0.75
+    },
+    "MISALIGNMENT 1.78mm": {
+      "mae": 0.17974398496240604,
+      "mean_pred": 0.75985,
+      "true": 0.9368421052631579
+    },
+    "MISALIGNMENT 1.90mm": {
+      "mae": 0.13001142857142858,
+      "mean_pred": 0.8699885714285716,
+      "true": 1.0
+    },
+    "MISALIGNMENT 2.0mm": {
+      "mae": 0.1476642857142857,
+      "mean_pred": 0.8523357142857143,
+      "true": 1.0
+    }
+  },
+  "tier_accuracy": 0.6895043731778425,
+  "tier_within_one": 0.967444120505345,
+  "unknown_fault_detection_rate": 0.43353174603174605,
+  "unknown_fault_not_healthy_rate": 0.8412698412698413,
+  "known_false_unknown_rate": 0.013605442176870748,
+  "rpm_within_5pct": 0.857795172863666,
+  "rpm_median_abs_err_hz": 0.9582000000000015,
+  "latency_ms": {
+    "dsp_ms": {
+      "mean": 9.901176125244618,
+      "p95": 9.972,
+      "max": 9.98
+    },
+    "inference_ms": {
+      "mean": 0.3069706457925636,
+      "p95": 0.312,
+      "max": 0.324
+    },
+    "anomaly_ms": {
+      "mean": 0.10877821265492499,
+      "p95": 0.115,
+      "max": 0.118
+    },
+    "total_ms": {
+      "mean": 10.316924983692108,
+      "p95": 10.389,
+      "max": 10.4
+    }
+  },
+  "device_vs_laptop": {
+    "class_agreement": 1.0,
+    "max_abs_severity_diff": 0.01349301223754884,
+    "max_abs_score_diff": 7.083635562821211e-05
+  }
+}

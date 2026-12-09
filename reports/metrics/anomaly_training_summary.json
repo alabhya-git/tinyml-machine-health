@@ -1,0 +1,11 @@
+{
+  "threshold": 4.100350856781006,
+  "known_windows": 2058,
+  "anomaly_windows": 1008,
+  "false_positive_rate_known": 0.013605442176870748,
+  "detection_rate_reserved": 0.43353174603174605,
+  "known_score_p50": 1.852042973271689,
+  "known_score_p99": 4.3344466633526215,
+  "anomaly_score_p50": 3.7635617530624828,
+  "roc_auc": 0.9235657982013666
+}

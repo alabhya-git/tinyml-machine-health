@@ -1,0 +1,51 @@
+{
+  "model_version": "1.0.0+four_class.cccf4239",
+  "model_sizes_bytes": {
+    "float32_tflite": 8192,
+    "int8_tflite": 5288,
+    "parameters": 1524
+  },
+  "host_measurement": {
+    "int8": {
+      "dsp_ms": 0.9637499970267527,
+      "inference_ms": 0.06269999721553177,
+      "anomaly_ms": 0.019850001990562305,
+      "total_ms": 1.046850000420818
+    },
+    "float32": {
+      "dsp_ms": 0.9343000019725878,
+      "inference_ms": 0.03899999865097925,
+      "anomaly_ms": 0.018900002032751217,
+      "total_ms": 0.9944499979610555
+    },
+    "int8_reference": {
+      "dsp_ms": 0.9280500016757287,
+      "inference_ms": 0.28744999872287735,
+      "anomaly_ms": 0.01769999653333798,
+      "total_ms": 1.2318500012042932
+    },
+    "numpy_feature_extraction_ms_mean": 0.7663740000134567,
+    "machine": "development laptop (Python/numpy + tf.lite reference kernels)"
+  },
+  "firmware_build": {
+    "esp32s3": {
+      "build_ok": true,
+      "static_ram_bytes": 98992,
+      "ram_total_bytes": 327680,
+      "flash_bytes": 423405,
+      "app_partition_bytes": 1310720,
+      "note": "static allocation at link time (globals + buffers); excludes heap/stack used at run time"
+    },
+    "esp32s3_builtin": {
+      "build_ok": true,
+      "static_ram_bytes": 90372,
+      "ram_total_bytes": 327680,
+      "flash_bytes": 371457,
+      "app_partition_bytes": 1310720,
+      "note": "static allocation at link time (globals + buffers); excludes heap/stack used at run time"
+    }
+  },
+  "esp32_measurement": {
+    "status": "NOT MEASURED YET - hardware not assembled. Run: python scripts/benchmark.py --device COMx"
+  }
+}

@@ -1,0 +1,97 @@
+# =============================================================================
+# Single source of truth for the TinyML Motor Condition Monitoring pipeline.
+# Python training, laptop inference, the dashboard and the exported firmware
+# headers are all derived from this file + the artifacts in models/.
+# If you change anything in `signal`, `features` or `classes`, you MUST re-run
+#   python scripts/run_pipeline.py
+# so the model, preprocessing.json and firmware headers are regenerated together.
+# =============================================================================
+
+project:
+  name: "TinyML Motor Condition Monitoring"
+  version: "1.0.0"
+
+signal:
+  sample_rate_hz: 800        # ADXL345 ODR. Fallback: 400 (retrain required!)
+  window_length: 1024        # samples -> 1.28 s at 800 Hz (power of two for FFT)
+  hop_length: 512            # 50 % overlap -> one inference every 0.64 s
+  units: "g"
+  axes: ["ax", "ay", "az"]
+  sample_rate_tolerance: 0.03   # recorded data must be within +/-3 % of nominal
+
+sensor:
+  model: "ADXL345"
+  range_g: 4                 # +/-4 g
+  full_resolution: true      # constant 3.9 mg/LSB scale in full-res mode
+  lsb_g: 0.0039              # datasheet typical full-res sensitivity (256 LSB/g)
+  max_counts: 1023           # 11-bit signed output at +/-4 g full resolution
+  spi_clock_hz: 1000000
+
+features:
+  min_freq_hz: 2.0           # ignore DC / drift bins below this
+  bands_hz:                  # band-energy fractions (upper band edge = Nyquist)
+    - [2, 10]
+    - [10, 20]
+    - [20, 40]
+    - [40, 80]
+    - [80, 150]
+    - [150, 250]
+    - [250, 400]
+  harmonic_tolerance_bins: 2 # +/- bins summed around each harmonic
+  num_segments: 8            # sub-windows for temporal irregularity feature
+  log_eps: 1.0e-6            # log10(x + log_eps) for amplitude-type features
+  rms_floor_g: 5.0e-5        # below this a window is treated as "no vibration"
+
+classes:
+  # Which supervised label set to train. `four_class` for the simulated demo,
+  # `reduced` for real hardware if IMBALANCE vs LOOSE_MOUNT is not separable.
+  active_set: "four_class"
+  sets:
+    four_class: ["OFF", "NORMAL", "IMBALANCE", "LOOSE_MOUNT"]
+    reduced: ["OFF", "NORMAL", "ABNORMAL"]
+  # Mapping from recorded/generated labels to the reduced set.
+  reduced_map:
+    OFF: "OFF"
+    NORMAL: "NORMAL"
+    IMBALANCE: "ABNORMAL"
+    LOOSE_MOUNT: "ABNORMAL"
+    ABNORMAL: "ABNORMAL"
+  # Reserved out-of-distribution conditions. NEVER used for classifier
+  # training, scaler fitting, K-means fitting or threshold selection.
+  reserved_anomaly_labels: ["ANOMALY_BEARING", "ANOMALY_RUB"]
+  unknown_state_name: "UNKNOWN_ANOMALY"
+
+synthetic:
+  seed: 20261127
+  sessions_per_class: 30
+  anomaly_sessions_per_type: 10
+  session_duration_s: 10.0
+
+split:
+  seed: 7
+  train: 0.6
+  val: 0.2
+  test: 0.2
+
+model:
+  hidden_units: [32, 16]
+  dropout: 0.1
+  l2: 1.0e-4
+  learning_rate: 0.001
+  batch_size: 32
+  max_epochs: 300
+  patience: 30
+  seed: 42
+
+anomaly:
+  n_clusters: 8
+  threshold_percentile: 99.0   # of known-condition VALIDATION distances
+  seed: 0
+
+decision:
+  smoothing_window: 3          # majority vote over the last N window decisions
+  min_votes: 2
+
+serial:
+  baud: 921600
+  raw_batch_max: 16
