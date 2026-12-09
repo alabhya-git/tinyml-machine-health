@@ -104,7 +104,18 @@ def main() -> int:
     s = serial.Serial()
     s.port, s.baudrate, s.timeout = args.port, 115200, 0.1
     s.dtr, s.rts = False, False  # open WITHOUT touching EN / IO0
-    s.open()
+    t_wait = time.time()
+    while True:  # another program (e.g. the web console tab) may still hold the port
+        try:
+            s.open()
+            break
+        except serial.SerialException:
+            if time.time() - t_wait > args.wait:
+                print(f"{args.port} stays busy - close the website tab / serial monitor and retry")
+                return 1
+            if int(time.time() - t_wait) % 10 == 0:
+                print(f"{args.port} is busy (website or serial monitor open?) - waiting ...", flush=True)
+            time.sleep(1)
     from esptool.targets import ESP32S3ROM
 
     try:

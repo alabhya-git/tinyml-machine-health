@@ -163,37 +163,42 @@ void StatusDisplay::show_diag(const char* sensor, float x, float y, float z, flo
 void StatusDisplay::show_health(const char* tier, int health, const char* condition, int severity_pct,
                                 int confidence_pct, float rot_hz, const char* reason, const char* source_tag,
                                 bool baseline_active) {
+  // Layout (128x64): TIER large on top, health number + source tag at the right,
+  // health bar, then condition and details in small text.
   if (!ok_ || !throttle()) return;
   if (health < 0) health = 0;
   if (health > 100) health = 100;
+  (void)baseline_active;  // shown by the condition text (AS LEARNED / CHANGED)
   g_oled.clearDisplay();
-  g_oled.setTextSize(1);
+  g_oled.setTextSize(2);
   g_oled.setCursor(0, 0);
-  g_oled.printf("%-8s %3d", tier, health);
-  g_oled.setCursor(OLED_WIDTH - 6 * (int)strlen(source_tag) - (baseline_active ? 8 : 0), 0);
-  g_oled.print(source_tag);
-  if (baseline_active) g_oled.print(" B");
-  // health bar
-  g_oled.drawRect(0, 10, OLED_WIDTH, 6, SSD1306_WHITE);
-  g_oled.fillRect(1, 11, (OLED_WIDTH - 2) * health / 100, 4, SSD1306_WHITE);
-  // condition, large when it fits
-  g_oled.setCursor(0, 19);
-  if (strlen(condition) <= 10) {
-    g_oled.setTextSize(2);
-    g_oled.println(condition);
-  } else {
-    g_oled.println(condition);
-    g_oled.println();
-  }
+  g_oled.print(tier);  // <= 8 chars x 12 px = 96 px
   g_oled.setTextSize(1);
-  g_oled.setCursor(0, 37);
-  if (severity_pct >= 0) g_oled.printf("sev %3d%%  conf %3d%%\n", severity_pct, confidence_pct);
-  else g_oled.printf("conf %3d%%\n", confidence_pct);
-  if (rot_hz > 0.f) g_oled.printf("1x %5.1f Hz %5.0f rpm\n", rot_hz, rot_hz * 60.f);
-  else g_oled.println("1x  --");
+  char hb[6];
+  snprintf(hb, sizeof(hb), "%d", health);
+  g_oled.setCursor(OLED_WIDTH - 6 * (int)strlen(hb), 0);
+  g_oled.print(hb);
+  char tag[6];
+  strncpy(tag, source_tag, sizeof(tag) - 1);
+  tag[sizeof(tag) - 1] = 0;
+  g_oled.setCursor(OLED_WIDTH - 6 * (int)strlen(tag), 8);
+  g_oled.print(tag);
+  // health bar
+  g_oled.drawRect(0, 18, OLED_WIDTH, 5, SSD1306_WHITE);
+  g_oled.fillRect(1, 19, (OLED_WIDTH - 2) * health / 100, 3, SSD1306_WHITE);
+  // condition (small) + details
+  g_oled.setCursor(0, 26);
+  g_oled.println(condition);
+  g_oled.setCursor(0, 36);
+  if (severity_pct >= 0) g_oled.printf("sev %3d%% conf %3d%%", severity_pct, confidence_pct);
+  else g_oled.printf("conf %3d%%", confidence_pct);
+  g_oled.setCursor(0, 46);
+  if (rot_hz > 0.f) g_oled.printf("1x %5.1fHz %5.0frpm", rot_hz, rot_hz * 60.f);
+  else g_oled.print("1x  --");
   char r[22];
   strncpy(r, reason, sizeof(r) - 1);
   r[sizeof(r) - 1] = 0;
+  g_oled.setCursor(0, 56);
   g_oled.print(r);
   g_oled.display();
 }
