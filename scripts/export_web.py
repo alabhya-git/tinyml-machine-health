@@ -35,7 +35,7 @@ def main() -> None:
     p = DspParams.from_dict(pre["dsp"])
     cat = catalogue(load_for_model(cfg, meta, p), meta, p.lsb_g)
 
-    chosen = {r.session_id: r for r in demo_playlist(cat)}
+    chosen = {r.session_id: r for r in demo_playlist(cat, web=True)}
     story = list(chosen)
     groups = defaultdict(list)
     for r in cat:

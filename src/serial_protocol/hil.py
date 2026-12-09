@@ -53,12 +53,18 @@ def catalogue(sessions, meta: dict, lsb_g: float) -> list[Recording]:
     return out
 
 
-def demo_playlist(cat: list[Recording], rpm_hz: float = 30.0) -> list[Recording]:
-    """Scripted story: healthy -> growing imbalance -> misalignment -> unseen bearing fault -> healthy.
-    Picks, for each step, the held-out recording whose speed is closest to rpm_hz."""
+# Scripted story: healthy -> growing imbalance -> misalignment -> unseen bearing fault -> healthy.
+# For each step, the held-out recording whose speed is closest to rpm_hz (fixed rule, not by outcome).
+def demo_playlist(cat: list[Recording], rpm_hz: float = 30.0, web: bool = False) -> list[Recording]:
+    """web=True: 10/20/35 g imbalance steps (6 g, the dataset's smallest fault, sits on the WATCH
+    edge and is shown separately as the detection limit). The firmware's built-in story uses 6/15/25/35 g."""
+    return _playlist(cat, rpm_hz, web)
+
+
+def _playlist(cat, rpm_hz, web):
     mis = "MISALIGN_H" if any(r.label == "MISALIGN_H" for r in cat) else "MISALIGNMENT"
-    steps = [("NORMAL", ""), ("IMBALANCE", "6g"), ("IMBALANCE", "15g"), ("IMBALANCE", "25g"), ("IMBALANCE", "35g"),
-             (mis, "0.5mm"), (mis, "2.0mm"), ("ANOMALY_BEARING", ""), ("NORMAL", "")]
+    imb = [("IMBALANCE", "10g"), ("IMBALANCE", "20g"), ("IMBALANCE", "35g")] if web else           [("IMBALANCE", "6g"), ("IMBALANCE", "15g"), ("IMBALANCE", "25g"), ("IMBALANCE", "35g")]
+    steps = [("NORMAL", "")] + imb + [(mis, "0.5mm"), (mis, "2.0mm"), ("ANOMALY_BEARING", ""), ("NORMAL", "")]
     used, out = set(), []
     for label, sev in steps:
         cands = [r for r in cat if r.label == label and (not sev or r.severity_label == sev) and r.session_id not in used]

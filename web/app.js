@@ -446,5 +446,8 @@ function wire() {
   wire(); setTab("demo");
   try { await loadManifest(); } catch (e) { document.body.insertAdjacentHTML("afterbegin", `<p class="bad">Could not load data/manifest.json: ${e}</p>`); }
   if (!("serial" in navigator)) addEvent("Browser", "No Web Serial here (use Chrome/Edge on a laptop). The 'No board' tab still works.");
+  const q = new URLSearchParams(location.search);
+  if (q.get("play") === "offline") { setTab("offline"); offlinePlay(storyList()); }
+  if (q.get("tab")) setTab(q.get("tab"));
   setInterval(render, 250);
 })();
