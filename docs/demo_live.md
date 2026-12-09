@@ -14,11 +14,25 @@ Code: https://github.com/alabhya-git/tinyml-machine-health · Slot 1: be there 9
    install the CP210x driver (silabs.com, "CP210x VCP drivers") - do this at home, not at the venue.
 2. Site → **Connect ESP32 (USB)** → pick the CP210x port → wait 2 s (events box shows *Connected fw 2.0.0*).
 3. **Play the demo story** once. **Self-test** once (Live sensor tab → expect *Self-test PASS 4/4*).
-4. **LEARN** rehearsal (not tested by us yet!): Live sensor tab → *Live inference* → put the board flat on
+4. **LEARN** rehearsal (works on the chip; needs a vibrating phone): Live sensor tab → *Live inference* → put the board flat on
    the phone, start a long vibration (alarm/ringtone on vibrate) → *LEARN normal* → keep it vibrating ~20 s
    (green LED fast-blinks, OLED shows a progress bar) → events say *Baseline READY*. Then stop the vibration
    or change the pattern → tier rises, *why* line shows the feature. If it misbehaves, skip it in the demo.
 5. Unplug, plug into the power bank, short-press **BOOT** → OLED cycles the built-in story (tag *D1/9…*).
+
+## 2b. What we measured on the real setup this morning (know this before the TAs ask)
+- **It senses vibration, not sound.** The ADXL345 is an accelerometer: it feels motion of whatever it
+  touches (like an industrial sensor bolted to a motor). Sound through air does nothing - measured:
+  fan audio from a speaker 33.6 mg vs 33.9 mg silence (the sensor's own noise).
+- **Board at rest** (desk or laptop palm rest): total vibration ≈ the sensor noise floor (~0.04–0.06 g)
+  → *NO VIBRATION → HEALTHY*. The laptop body hardly vibrates; finger drumming next to the board did
+  not register either.
+- **Board moved / shaken / handled by the wires** → real vibration that looks nothing like the
+  machines in training → *UNKNOWN → CRITICAL*. That is the unknown-fault detector doing its job.
+- **LEARN works on the chip** (tested 07:2x): it learned in ~27 s, stored threshold 4.46 in flash; the
+  same input then read *AS LEARNED → HEALTHY* instead of UNKNOWN/CRITICAL. To show the
+  "learned → CHANGED" step you need a clearly vibrating object (phone on vibrate); our laptop is too still.
+  The board was reset to "no baseline" afterwards.
 
 ## 3. Roles (3 people)
 - **A - presenter**: talks, points at the OLED/LEDs.
@@ -60,10 +74,18 @@ A points at the OLED/LEDs:
 - Any unseen bearing fault (ball / cage / outer race) - shows the unknown detector, and that not every
   window is caught (43 %).
 
-**(6) LEARN, 1–2 min** (if rehearsal worked): "The classifier only knows the test rig. For a new
+**(6) Live sensor, 1–2 min** (Live sensor tab → *Live inference*):
+- Board lying still → *NO VIBRATION / HEALTHY*. "It only reacts to vibration it feels through contact."
+- Pick the board up and shake it gently → *UNKNOWN / CRITICAL*, *why* line names the feature.
+  "This vibration is unlike every machine condition it was trained on, so it refuses to call it healthy."
+- **LEARN, only if a teammate can make a phone vibrate** (call it, phone on vibrate, board flat on the
+  phone): "The classifier only knows the test rig. For a new
 machine the device learns *its* normal on the chip: mean and spread of 31 features over 40 windows,
 then it calibrates its own threshold on 20 more, stores it in flash." Phone vibrating → LEARN → change
-the vibration → tier rises, *why* line names the feature. Also: long-press BOOT does LEARN without a laptop.
+the vibration (lift the board, shake it) → *CHANGED*, tier rises. Before LEARN the phone reads
+UNKNOWN/CRITICAL, after LEARN *AS LEARNED/HEALTHY* - that contrast is the point. Long-press BOOT also
+starts LEARN. If no phone vibration is available, *say* it: "LEARN is verified on the chip; it needs a
+running machine, and our laptop barely vibrates."
 
 **(7) Results, 1 min.** Results tab. Quote:
 - On the ESP32, 219 held-out recordings: **94.3 %** fault type, tier **96.7 % within one** (69 % exact),
@@ -131,3 +153,19 @@ rig (that is why LEARN exists); dataset units undocumented (taken as g).
 884 B; static RAM 229 KB; flash 858 KB incl. the built-in demo recordings.
 
 **What would you do next?** Record our own labelled machine data; 1D-CNN on the spectrum; wireless alerts.
+
+**Does it work for sound?** No, by design: it is a vibration (accelerometer) monitor. Industrial
+condition monitoring puts accelerometers in contact with the machine because vibration carries the
+mechanical signature (imbalance at 1× rpm, misalignment at 2×) much more directly than airborne sound.
+We measured that playing machine audio at the sensor does not register.
+
+**Why does it say CRITICAL when I shake it?** Shaking is a strong vibration unlike any healthy machine
+condition it learned; the unknown-fault score is far above the threshold. A product would be mounted
+on a machine and LEARN that machine's normal first.
+
+**How do you know the board is not just printing pre-computed answers?** SELFTEST recomputes golden
+windows on the chip; in STREAM mode the laptop sends only raw integer samples (show the Events box /
+serial log); the live sensor mode has no laptop data at all; the built-in demo runs on a power bank.
+
+**What does the laptop do?** Only sends samples and draws the device's JSON output. Inference timings in
+each message are measured on the ESP32 (micros()).

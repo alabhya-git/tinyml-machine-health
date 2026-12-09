@@ -16,7 +16,7 @@ Legend: ✅ done and verified · 🟡 done, partly verified · ➖ not done
 | Shaft-speed (rpm) estimate | ✅ | on device 85.8 % within 5 % of tachometer |
 | Hardware-in-the-loop STREAM mode | ✅ | `scripts/stream_eval.py`: 219 recordings streamed, 0 lost lines; device = laptop decisions 100 % |
 | On-device `SELFTEST` | ✅ | PASS 4/4 on the board (TFLM). It found the per-channel quantisation bug in the TFLM library, fixed by per-tensor quantisation |
-| On-device LEARN / FORGET (baseline in flash) | 🟡 | implemented + compiled; boot-time flash read seen only for the empty case (`baseline: none`); **a learning run on a real vibrating object (and restore of a saved baseline) not yet demonstrated** |
+| On-device LEARN / FORGET (baseline in flash) | ✅ | learned on the board (2026-12-09, ~27 s, threshold 4.46 saved); afterwards same input = AS LEARNED/HEALTHY. CHANGED path needs a clearly vibrating object (not demonstrated: our laptop palm rest is at the sensor noise floor) |
 | OLED health screen, tier LEDs | 🟡 | running on the board (STREAM + live); appearance to be checked on camera for the video |
 | Demo console (dashboard v2) | ✅ | headless test of all three sources; ESP32 mode tested against the board (15 g → WARNING, truth WARNING) |
 | Flashing workaround for our board | ✅ | `scripts/flash_esp32.py` + hold BOOT (auto-reset circuit does not reach IO0) |
