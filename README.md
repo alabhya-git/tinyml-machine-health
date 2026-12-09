@@ -112,7 +112,7 @@ docs/                      product_spec · demo_video · serial_protocol · hard
 ## Documentation
 
 * [docs/product_spec.md](docs/product_spec.md): what the product does, what we claim and don't
-* [docs/demo_video.md](docs/demo_video.md): demo shot list and narration
+* [docs/demo_live.md](docs/demo_live.md): live demo runbook + viva answers · web console: https://alabhya-git.github.io/tinyml-machine-health/
 * [docs/serial_protocol.md](docs/serial_protocol.md): telemetry, STREAM wire format, commands
 * [docs/hardware_bringup.md](docs/hardware_bringup.md): flashing our board (hold BOOT), bring-up stages
 * [docs/architecture.md](docs/architecture.md): pipeline, contracts, parity strategy

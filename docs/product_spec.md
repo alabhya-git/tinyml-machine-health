@@ -65,7 +65,7 @@ learning.
 
 ## Demo (what the audience sees)
 
-See [demo_video.md](demo_video.md) for the shot list. In short:
+See [demo_live.md](demo_live.md) for the live runbook. In short:
 
 1. Board boots, `SELFTEST` PASS on the OLED (DSP + INT8 parity on the chip).
 2. Dashboard → *ESP32 · machine recordings* → **Play the demo story**: normal → imbalance 6 g →
